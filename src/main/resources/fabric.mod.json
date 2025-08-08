@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "directionalsubtitles",
+	"version": "${version}",
+	"name": "Directional Subtitles",
+	"description": "Shows subtitles in a circle based on the direction it's coming from.",
+	"authors": [
+		"awildergoose"
+	],
+	"contact": {
+		"sources": "https://www.github.com/awildergoose/directionalsubtitles",
+		"issues": "https://www.github.com/awildergoose/directionalsubtitles/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/directionalsubtitles/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"awildgoose.directionalsubtitles.DirectionalSubtitles"
+		],
+		"modmenu": [
+			"awildgoose.directionalsubtitles.ModMenuApiImpl"
+		]
+	},
+	"mixins": [
+		"directionalsubtitles.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*",
+		"cloth-config": ">=19.0.147"
+	},
+	"suggests": {
+		"modmenu": ">=15.0.0-beta.3"
+	}
+}

@@ -1,0 +1,10 @@
+{
+  "text.autoconfig.directionalsubtitles.title": "Directional Subtitles",
+  "text.autoconfig.directionalsubtitles.option.enabled": "Enabled",
+  "text.autoconfig.directionalsubtitles.option.anchorToHotbar": "Anchor to Hotbar",
+  "text.autoconfig.directionalsubtitles.option.xOffset": "X offset",
+  "text.autoconfig.directionalsubtitles.option.yOffset": "Y offset",
+  "text.autoconfig.directionalsubtitles.option.radius": "Circle radius",
+  "text.autoconfig.directionalsubtitles.option.filterFootsteps": "Filter footstep sounds",
+  "text.autoconfig.directionalsubtitles.option.subtitleLifetime": "Subtitle lifetime (in ticks)"
+}
