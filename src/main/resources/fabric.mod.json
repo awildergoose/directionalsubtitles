@@ -3,7 +3,7 @@
 	"id": "directionalsubtitles",
 	"version": "${version}",
 	"name": "Directional Subtitles",
-	"description": "Shows subtitles in a circle based on the direction it's coming from.",
+	"description": "Shows subtitles in a circular formation, based on the direction that the sound is coming from!",
 	"authors": [
 		"awildergoose"
 	],
